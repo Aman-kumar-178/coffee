@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Root Variables */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  --primary: #8B1E3F;
+  --secondary: #c08955;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* Base Styling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, Arial, Helvetica, sans-serif;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Smooth image rendering */
+img {
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Button smooth animation */
+button {
+  transition: all 0.3s ease;
+}
+
+/* Selection color */
+::selection {
+  background: #c08955;
+  color: white;
+}
